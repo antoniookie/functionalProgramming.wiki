@@ -1,13 +1,15 @@
-``# Programação Funcional - Conceitos:
+# Programação Funcional - Conceitos:
 
 ## O que é programação funcional?
 
 É um **paradigma** de linguagem de programação onde **funções** ditam o ritmo e a estrutura do código.
 Além disso, podemos considerar como um estilo de programar ou um mindset que busca seu objetivo, no caso executar algo via código, através de **funções**.
-Baseado no uso de funções, entende-se que a reusabilidade das mesmas, além do conceito de DRY _(dont repeat yourself)_, que busca uma maior simplicidade e menos escrita de um código.
+Baseado no uso de funções, entende-se que a reusabilidade das mesmas, pode ser aplicada no conceito de DRY _(dont repeat yourself)_, que busca uma maior simplicidade e menos escrita de um código.
+Pessoalmente, sou mais familiarizado com a Programação Orientada a Objetos, que busca trazer a vida real ao seu código, utilizando do conceito de Classes, Métodos, atributos e instâncias.
 
 ## Programação funcional em JavaScript
 
+O JavaScript, originalmente baseado em orientação á objetos acabou se tornando uma base excelente para a programação funcional, com uma série de adaptações e mudanças que nos permitem utilizar ambos os paradigmas.
 Uso diariamente um framework de JavaScript chamado React.JS, que é um excelente exemplo de como o mesmo se adaptou á programação funcional, buscando maior simplicidade e reutilização de códigos, justificando o seu foco, que é a criação de componentes, que são baseados em funções.
 Em um exemplo mais claro, podemos passar uma _array_ de objetos cujo cada um deverá renderizar uma estrutura, vejamos:
 
@@ -56,3 +58,40 @@ Nesse caso, estamos utilizando uma função do JavaScript chamada _map_. Ela des
 Em outros paradigmas, utilizaríamos estruturas como while, ou o for, o que tomaria bastante de nosso código.
 Em outras palavras, criamos uma função chamada _PlayersList_, que recebe como parâmetro _props_, o que indica que a mesma necessitará de alguma estrutura fora de seu escopo para funcionar.
 Dentro dela, ela retorna uma _ul_ que renderiza cada objeto da _array players_ e seus atributos.
+
+Esse é um dos inúmeros exemplos que poderíamos usar na programação funcional. Neste caso, poderia repetir quantas vezes quiser esta função, como componente, e passando listas ou arrays diferentes, codificando a mesma uma vez só.
+
+## Bases da Programação Funcional
+
+Iremos ver alguns dos conceitos mais importantes da programação funcional, buscando assim, uma maior familiaridade com o paradigma.
+
+### Funcões puras
+
+As funções puras são aquelas cujo sua estrutura não depende de dados externos, como:
+
+- variaveis
+- constantes
+- métodos
+  E assim, seu output depende somente de seu input, de modo que, assim, todas as vezes que inserirmos o mesmo input, sempre resultará na mesma coisa. Como exemplo, podemos citar:
+
+      ` function tax(income){
+          return (tax * 0.20)
+      }
+
+          tax(1000);
+          //200
+      `
+
+Como podemos ver, um exemplo simples. Toda a operação se baseia em dados pré-definidos dentro do escopo da função, mas podemos fazer a mesma operação de uma maneira "impura":
+`
+const rate = 0.375
+function tax(income, rate){
+return (income \* rate)
+}
+
+        tax(3000, rate)
+        //1125
+
+Nela, se recebe dois parâmetros, sendo que um é uma variável global e fora do escopo da função, se tornando impura.
+
+### Funções Impuras
