@@ -72,25 +72,25 @@ As funções puras são aquelas cujo sua estrutura não depende de dados externo
 - variaveis
 - constantes
 - métodos
-  E assim, seu output depende somente de seu input, de modo que, assim, todas as vezes que inserirmos o mesmo input, sempre resultará na mesma coisa. Como exemplo, podemos citar:
+- E assim, seu output depende somente de seu input, de modo que, assim, todas as vezes que inserirmos o mesmo input, sempre resultará na mesma coisa. Como exemplo, podemos citar:
 
-      ` function tax(income){
-          return (tax * 0.20)
-      }
+       ` function tax(income){
+           return (tax * 0.20)
+       }
 
-          tax(1000);
-          //200
-      `
+           tax(1000);
+           //200
+       `
 
 Como podemos ver, um exemplo simples. Toda a operação se baseia em dados pré-definidos dentro do escopo da função, mas podemos fazer a mesma operação de uma maneira "impura":
-`
-const rate = 0.375
-function tax(income, rate){
-return (income \* rate)
-}
 
-        tax(3000, rate)
-        //1125
+    const rate = 0.375
+    function tax(income, rate){
+        return (income \* rate)
+    }
+
+    tax(3000, rate)
+    //1125
 
 Nela, se recebe dois parâmetros, sendo que um é uma variável global e fora do escopo da função, se tornando impura.
 
