@@ -119,3 +119,113 @@ Nela, se recebe dois parâmetros, sendo que um é uma variável global e fora do
     // O seu animalzinho se chama Toto e é da raça Husky.
 
 Na função acima, buscamos exemplificar da maneira mais simples essa utilização, onde reutilizamos puppyName dentro de puppyInfo. Podendo reutilizar de várias outras maneiras, como em puppyType.
+
+## Map, Reduce, Filter
+
+Os métodos _map_, _reduce_ e _filter_, são algumas das ferramentas que a programação funcional do JavaScript nos possibilita. Com ela, podemos realizar operações sem modificar as estruturas de uma array. Isso nos dá várias possibilidades, podendo selecionar, ou dividir, ou até mesmo, cortar algumas opçōes sem comprometer a estrutura original da array.
+Dado um conjunto de dados, como:
+const players = [
+{
+name: 'Neymar',
+valueMarket: 100,
+birthYear: 1992,
+},
+{
+name: 'Rodrygo',
+valueMarket: 35,
+birthYear: 2001
+},
+{
+name: 'Cássio',
+valueMarket: 2,
+birthYear: 1987
+},
+{
+name: "Vinicius Jr",
+valueMarket: 40,
+birthYear: 2000
+}
+]
+
+Dado esse array de jogadores, vamos manipulá-lo:
+
+## Filter
+
+    const idadeMin = players.filter(player => (player.birthYear > 1999));
+    console.log(idadeMin)
+    //[
+        {
+            name: 'Rodrygo',
+            valueMarket: 35,
+            birthYear: 2001
+        },
+        {
+            name: "Vinicius Jr",
+            valueMarket: 40,
+            birthYear: 2000
+        }
+    ]
+
+O método console.log() só retornará os jogadores nascidos após os ano de 1999, filtrando assim, o array e criando um novo, sob nome de idadeMin.
+
+## Map
+
+const nome_idade = players.map((player) => {
+`${player.name}` + ' - ' + `${player.birthYear}`;
+});
+console.log(nome_idade);
+//[
+'Neymar - 1992',
+'Rodrygo - 2001',
+'Cassio - 1997',
+'Vinicius Jr - 2000'
+]
+
+Assim, o .map percorre toda a array e cria uma nova utilizando de atributos dos objetos, mapeando somente aquilo que é pedido e retornando uma string para cada objeto contida nela.
+
+## REDUCE
+
+const valorMercadoTotal = players.reduce((resultado, atual) => {
+return(resultado + atual.valueMarket);
+}, 0)
+
+console.log(valorMercadoTotal)
+//177
+
+## HOOKS
+
+No React, podemos citar a existência dos famosos _Hooks_, um paraíso na terra para quem utiliza a programação funcional. Com eles, podemos manipular os estados dos componentes (que basicamente são funções), além de utilizar do conceito de desestruturação nos mesmos.
+A diminuição de uma sintaxe repetitiva acaba por facilitar a leitura do código e maior sobrevida para os pulsos dos programadores (rs), como no exemplo abaixo:
+
+    const aluno = {
+        nome: 'Antonio Luiz',
+        ra: '12434',
+        cpf: '32323202932',
+        curso: 'Ciência da Computação'
+    }
+
+** Sem utilizar da desestruturação, para imprimirmos, será assim: **
+console.log(aluno.nome);
+console.log(aluno.ra);
+console.log(aluno.cpf);
+console.log(aluno.curso);
+
+    Se utilizarmos, bastaria fazer assim:
+
+    const {nome, ra, cpf, curso} = aluno;
+    console.log(nome)
+    console.log(ra)
+    console.log(cpf)
+    console.log(curso)
+
+Sobre os hooks, devemos citar a existência de estados no React, onde podemos alterar de acordo com nossa vontade.
+
+Caso precisemos criar uma array vazia, que recebe vários objetos de um banco de dados, poderiamos criar um useState para manipular:
+const [produtos, setProdutos] = useState([]);
+
+A cada utilizacao do useState, o setProdutos incluirá dentro de produtos a informação.
+
+## CONCLUSŌES
+
+Dito isso, temos aqui um artigo bem simples sobre a programação funcional, um paradigma em alta e com bastante modularização e capacidade de ser reutilizado, além na diminuição considerável da sintaxe.
+De início, se mostra bastante complicado, estranho, pois o costume da utilização de classes se torna mais lógico dada a proximidade com a vida real. Porém, com o tempo, percebemos que passa a programação funcional, na verdade, ocupa bem menos tempo e linhas de código.
