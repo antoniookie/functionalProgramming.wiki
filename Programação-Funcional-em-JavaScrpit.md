@@ -13,25 +13,26 @@ O JavaScript, originalmente baseado em orientação á objetos acabou se tornand
 Uso diariamente um framework de JavaScript chamado React.JS, que é um excelente exemplo de como o mesmo se adaptou á programação funcional, buscando maior simplicidade e reutilização de códigos, justificando o seu foco, que é a criação de componentes, que são baseados em funções.
 Em um exemplo mais claro, podemos passar uma _array_ de objetos cujo cada um deverá renderizar uma estrutura, vejamos:
 
-const players = [
-{
-name: 'Neymar',
-position: 'Left-wing',
-age: 28,
-club: 'PSG',
-},
-{
-name: 'Giuliano',
-position: 'Central Midfielder',
-age: 32,
-club: 'Corinthians'
-},
-{
-name: 'Gabriel Barbosa',
-position: 'Striker',
-age: 24,
-club: 'Flamengo'
-}
+    const players = [
+            {
+                name: 'Neymar',
+                position: 'Left-wing',
+                age: 28,
+                club: 'PSG',
+            },
+            {
+                name: 'Giuliano',
+                position: 'Central Midfielder',
+                age: 32,
+                club: 'Corinthians'
+            },
+            {
+                name: 'Gabriel Barbosa',
+                position: 'Striker',
+                age: 24,
+                club: 'Flamengo'
+            }
+
 ]
 
         export const PlayersList = (props) => {
@@ -74,13 +75,12 @@ As funções puras são aquelas cujo sua estrutura não depende de dados externo
 - métodos
 - E assim, seu output depende somente de seu input, de modo que, assim, todas as vezes que inserirmos o mesmo input, sempre resultará na mesma coisa. Como exemplo, podemos citar:
 
-       ` function tax(income){
+        function tax(income){
            return (tax * 0.20)
        }
 
            tax(1000);
            //200
-       `
 
 Como podemos ver, um exemplo simples. Toda a operação se baseia em dados pré-definidos dentro do escopo da função, mas podemos fazer a mesma operação de uma maneira "impura":
 
@@ -94,4 +94,6 @@ Como podemos ver, um exemplo simples. Toda a operação se baseia em dados pré-
 
 Nela, se recebe dois parâmetros, sendo que um é uma variável global e fora do escopo da função, se tornando impura.
 
-### Funções Impuras
+### Funções de ordem maior
+
+    Na programação funcional, podemos citar também as chamadas *high order functions*,
