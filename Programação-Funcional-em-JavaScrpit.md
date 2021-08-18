@@ -76,7 +76,7 @@ As funções puras são aquelas cujo sua estrutura não depende de dados externo
 - E assim, seu output depende somente de seu input, de modo que, assim, todas as vezes que inserirmos o mesmo input, sempre resultará na mesma coisa. Como exemplo, podemos citar:
 
         function tax(income){
-           return (tax * 0.20)
+           return (income * 0.20)
        }
 
            tax(1000);
@@ -86,7 +86,7 @@ Como podemos ver, um exemplo simples. Toda a operação se baseia em dados pré-
 
     const rate = 0.375
     function tax(income, rate){
-        return (income \* rate)
+        return (income * rate)
     }
 
     tax(3000, rate)
