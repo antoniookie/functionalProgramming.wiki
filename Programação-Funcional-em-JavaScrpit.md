@@ -96,4 +96,26 @@ Nela, se recebe dois parâmetros, sendo que um é uma variável global e fora do
 
 ### Funções de ordem maior
 
-    Na programação funcional, podemos citar também as chamadas *high order functions*,
+    Na programação funcional, podemos citar também as chamadas *high order functions*, que são funções que podem receber outras funções dentro de seu escopo.
+    Elas se tornam primordiais ao passo que a programação funcional utiliza do conceito de reusabilidade, sendo assim, podem ser incluídas dentro dela as mais diversas funções, se tornando as chamadas callback.
+    Quando se engloba funções dentro de funções, percebemos que o código fica bem mais limpo, menos repetitivo e mais abrangente.
+
+
+    function puppyName(name){
+        return "O seu animalzinho se chama" + name;
+    }
+
+    function puppyInfo(age, name){
+        return puppyName(name) + "" + "e possui ${age} anos.";
+    }
+
+    function puppyType(type, name){
+        return puppyName(name) + " " + "e é da raça ${type}. ";
+    }
+
+    puppyInfo(3, "Pipo");
+    // O seu animalzinho se chama Pipo e possui 3 anos.
+    puppyTipe("Husky", "Toto");
+    // O seu animalzinho se chama Toto e é da raça Husky.
+
+Na função acima, buscamos exemplificar da maneira mais simples essa utilização, onde reutilizamos puppyName dentro de puppyInfo. Podendo reutilizar de várias outras maneiras, como em puppyType.
