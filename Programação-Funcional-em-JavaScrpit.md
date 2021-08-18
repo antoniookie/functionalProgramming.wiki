@@ -204,11 +204,11 @@ A diminuição de uma sintaxe repetitiva acaba por facilitar a leitura do códig
         curso: 'Ciência da Computação'
     }
 
-** Sem utilizar da desestruturação, para imprimirmos, será assim: **
-console.log(aluno.nome);
-console.log(aluno.ra);
-console.log(aluno.cpf);
-console.log(aluno.curso);
+ Sem utilizar da desestruturação, para imprimirmos, será assim: 
+     console.log(aluno.nome);
+     console.log(aluno.ra);
+     console.log(aluno.cpf);
+     console.log(aluno.curso);
 
     Se utilizarmos, bastaria fazer assim:
 
