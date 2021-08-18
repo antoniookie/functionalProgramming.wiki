@@ -50,4 +50,9 @@ club: 'Flamengo'
                 </>
             )
         }
-    
+    `
+
+Nesse caso, estamos utilizando uma função do JavaScript chamada _map_. Ela destrincha cada estrutura dentro de um _array_, criando para cada um uma estrutura chamada _product_ e nesse caso, retorna para cada _product_, baseada em seus parâmetros, um _list item_ que retorna os dados desse objeto.
+Em outros paradigmas, utilizaríamos estruturas como while, ou o for, o que tomaria bastante de nosso código.
+Em outras palavras, criamos uma função chamada _PlayersList_, que recebe como parâmetro _props_, o que indica que a mesma necessitará de alguma estrutura fora de seu escopo para funcionar.
+Dentro dela, ela retorna uma _ul_ que renderiza cada objeto da _array players_ e seus atributos.
