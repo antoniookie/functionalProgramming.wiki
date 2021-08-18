@@ -1,4 +1,4 @@
-# Programação Funcional - Conceitos:
+``# Programação Funcional - Conceitos:
 
 ## O que é programação funcional?
 
@@ -10,7 +10,7 @@ Baseado no uso de funções, entende-se que a reusabilidade das mesmas, além do
 
 Uso diariamente um framework de JavaScript chamado React.JS, que é um excelente exemplo de como o mesmo se adaptou á programação funcional, buscando maior simplicidade e reutilização de códigos, justificando o seu foco, que é a criação de componentes, que são baseados em funções.
 Em um exemplo mais claro, podemos passar uma _array_ de objetos cujo cada um deverá renderizar uma estrutura, vejamos:
-`
+
 const players = [
 {
 name: 'Neymar',
@@ -50,4 +50,4 @@ club: 'Flamengo'
                 </>
             )
         }
-    `
+    
