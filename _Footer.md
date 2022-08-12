@@ -1,1 +1,1 @@
-Escrito por Antonio Luiz, Matheus dos Santos e Lucas Porto.
+Escrito por Antonio Luiz.
